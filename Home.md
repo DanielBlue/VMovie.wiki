@@ -1,12 +1,12 @@
-##声明
+## 声明
 以下所有 API 均由**V电影**(http://www.vmovier.com/ )提供，本人(Mao Qi)采取非正常手段获取。获取与共享之行为或有侵犯V电影权益的嫌疑。若被告知需停止共享与使用，本人会及时删除此页面与整个项目。<br />请您暸解相关情况，并遵守相关协议。
 
 ##API说明
 - 接受格式为JSON
 - HTTP Method为`GET`和`POST`,下面会注明
 
-##API分析
-###1.首页`最新`Banner
+## API分析
+### 1.首页`最新`Banner
 - `GET` URL:`https://app.vmovier.com/apiv3/index/getBanner`
 - 相应实例
  
@@ -27,7 +27,7 @@
 		- `app_banner_type`：有两个参数`1`和`2`，`1`代表打开是网页，`2`代表打开是视频页
 		- `app_banner_param`：和`app_banner_type`配合使用，若`app_banner_type`为1，则这里是网址链接；若`app_banner_type`为2，则这里是视频id，后面`POST`请求视频链接会用到
 
-###2.首页`最新`List
+### 2.首页`最新`List
 - `GET＆POST` URL:`https://app.vmovier.com/apiv3/post/getPostByTab`
 	- `说明`：第一次获取List时用`GET`请求，服务器会返回10条item，之后再加载则用`POST`请求
 		- `POST`参数：
@@ -78,7 +78,7 @@
 	- `cates`：
 		- `catename`：分类名称
 
-###3.首页`频道`List
+### 3.首页`频道`List
 - `GET` URL：`https://app.vmovier.com/apiv3/cate/getList`
 - 相应实例：
 
